@@ -1,0 +1,20 @@
+# R temporary files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Workspace backup
+project_workspace.RData
+
+# Original datasets
+sentinel_big_campaign_with_outliers_train.csv
+sentinel_big_campaign_test.csv
+
+# Generated files
+outputs/models/
+outputs/interactive/
+
+# Operating system files
+.DS_Store
+Thumbs.db

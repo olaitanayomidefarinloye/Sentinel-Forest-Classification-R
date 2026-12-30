@@ -1,0 +1,9 @@
+"Model","Actual","Predicted","n","Percentage"
+"Logistic Regression","Non-forest","Non-forest",4517,94.7158733487104
+"Logistic Regression","Non-forest","Forest",252,5.28412665128958
+"Logistic Regression","Forest","Non-forest",2584,5.08331202171818
+"Logistic Regression","Forest","Forest",48249,94.9166879782818
+"Random Forest","Non-forest","Non-forest",4464,93.6045292514154
+"Random Forest","Non-forest","Forest",305,6.39547074858461
+"Random Forest","Forest","Non-forest",3605,7.09184978262153
+"Random Forest","Forest","Forest",47228,92.9081502173785
